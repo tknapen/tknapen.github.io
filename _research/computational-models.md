@@ -13,7 +13,7 @@ Our encoding models explain a brain response from the sensory input or from acti
 
 ## Approach
 
-An fMRI voxel samples hundreds of thousands of neurons. On a retinotopic map, neurons with similar receptive fields lie close together, so each voxel has a preference: its population receptive field (pRF), the region of visual space it responds to. We fit pRF models to responses to mapping stimuli and extend them with computations such as divisive normalization.
+An fMRI voxel samples hundreds of thousands of neurons. On a retinotopic map, neurons with similar receptive fields lie close together, so each voxel has a preference: its population receptive field (pRF), the region of visual space it responds to (reviewed in [Dumoulin and Knapen, 2018](/publications/2018-6-11-ARVS/)). We fit pRF models to responses to mapping stimuli and extend them with computations such as divisive normalization.
 
 ### A pRF model in three steps
 
@@ -21,7 +21,7 @@ An fMRI voxel samples hundreds of thousands of neurons. On a retinotopic map, ne
 
 {% include clip.html id="stimulus-to-bold" %}
 
-**A chain of stages.** The prediction comes from a sequence of operations on the stimulus: extracting features, pooling them over space with the receptive field, transforming the pooled signal, neural dynamics and the hemodynamic response. Most stages have parameters of their own, and the pRF models we use differ in what these stages compute.
+**A chain of stages.** The prediction comes from a sequence of operations on the stimulus: extracting features (reviewed in [Roth et al., 2024](/publications/2024-06-21-chapter/)), pooling them over space with the receptive field, transforming the pooled signal, neural dynamics and the hemodynamic response. Most stages have parameters of their own, and the pRF models we use differ in what these stages compute.
 
 {% include clip.html id="model-as-chain" %}
 
@@ -51,14 +51,14 @@ For behavior and the pupil, we use models of learning and decision making to est
 
 ## What we have found
 
-**Normalization explains diverse pRF responses.** A pRF model based on divisive normalization captured seemingly disparate response signatures in human visual cortex with a single computation, and outperformed existing pRF models; its parameters varied systematically across the visual hierarchy ([Aqil et al., 2021](/publications/2021-11-15-PNAS/)). Comparing these parameters from 7T fMRI with receptor density maps from positron emission tomography provided evidence that serotonin and GABA receptor densities are a biological substrate for modulations of normalization in the human visual system ([Aqil et al., 2024](/publications/2024-01-03-SA/)).
+**Normalization explains diverse pRF responses.** A pRF model based on divisive normalization captured seemingly disparate response signatures in human visual cortex with a single computation, and outperformed existing pRF models; its parameters varied systematically across the visual hierarchy ([Aqil et al., 2021](/publications/2021-11-15-PNAS/)).
 
-**Contextual computation under psilocybin.** In humans, psilocybin altered contextual perception in the Ebbinghaus illusion and contextual modulation of visual cortical responses, and a computational model captured and linked both changes ([Aqil et al., 2025](/publications/2025-11-21-NC/)).
+**Normalization and neurochemistry.** Across regions of visual cortex, the model's parameters covaried with receptor densities from an independent positron emission tomography atlas. The activation constant, a constant added to the drive of the activation pool, was higher where GABA receptor density was higher and lower where serotonin 5-HT<sub>1A</sub> density was higher ([Aqil et al., 2024](/publications/2024-01-03-SA/)). This evidence is correlational, and the two measures come from different people. A drug study tested the link. In a randomized, double-blind, placebo-controlled crossover study, 5 mg and 10 mg of psilocybin, a serotonergic psychedelic, increased the Ebbinghaus illusion by about 40% and 60% relative to placebo. In 7T fMRI, psilocybin reduced surround suppression in V1, V2 and V3, which the normalization model captured as a lower activation constant. The relation between the cortical and the perceptual change across individuals is limited by sample size (12 participants with fMRI) ([Aqil et al., 2025](/publications/2025-11-21-NC/)).
 
-**Attention changes how visual cortex samples space.** Spatial and feature-based attention interacted in how human visual cortex resampled space; an attentional gain field of varying precision explains this parsimoniously ([van Es et al., 2018](/publications/2018-12-07-EL/)). Focused attention attracted pRFs toward the attended location more strongly than distributed attention did ([Sheikh Abdirashid et al., 2025](/publications/2025-09-02-JoV/)).
+**Attention changes how visual cortex samples space.** Attending a location pulls pRFs toward it. Attention field models describe this as a multiplication: the pRF is multiplied by a Gaussian attention field centered on the attended location, and the product lies closer to that location. Spatial and feature-based attention interacted in this resampling, in a way explained by variations in the precision of the attention field ([van Es et al., 2018](/publications/2018-12-07-EL/)). Attention focused on a 0.1° target at fixation attracted pRFs more strongly than attention distributed over the display ([Sheikh Abdirashid et al., 2025](/publications/2025-09-02-JoV/)). Lowering stimulus contrast from 80% to 5% changed response amplitudes but not the attraction, as attention field models predict and a Bayesian account does not ([Sheikh Abdirashid et al., 2025, preprint](/publications/2025-07-04-bioRxiv/)).
 
 **The pupil tracks learning variables.** In a reinforcement learning task, the human pupil dilated before a choice with trial-by-trial value beliefs. After feedback, early dilation scaled with value uncertainty and later constriction with signed reward prediction errors ([Van Slooten et al., 2018](/publications/2018-11-30-PCB/)).
 
 ## Open questions
 
-Can a small set of canonical computations, with parameters set by local neurochemistry, account for responses beyond visual cortex? How should encoding models handle the eye movements and complex input of natural vision? To make these models easier to apply and extend, the Popylar project develops [prfmodel](/software/), a community Python package for pRF and connective field modeling. Version 0.2.0 was released for our [workshop in Coimbra](/2026/11/06/popylar-workshop-coimbra.html) in November 2026.
+Can a small set of canonical computations, with parameters set by local neurochemistry, account for responses beyond visual cortex? How should encoding models handle the eye movements and complex input of natural vision, as in [Arrow of Time](/arrow-of-time/)? To make these models easier to apply and extend, the Popylar project develops [prfmodel](/software/), a community Python package for pRF and connective field modeling. Version 0.2.0 was released for our [workshop in Coimbra](/2026/11/06/popylar-workshop-coimbra.html) in November 2026.
