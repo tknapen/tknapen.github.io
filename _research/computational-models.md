@@ -13,7 +13,7 @@ Our encoding models explain a brain response from the sensory input or from acti
 
 ## Approach
 
-An fMRI voxel samples hundreds of thousands of neurons. On a retinotopic map, neurons with similar receptive fields lie close together, so each voxel has a preference: its population receptive field (pRF), the region of visual space it responds to. We fit pRF models to responses to mapping stimuli and extend them with computations such as divisive normalization.
+An fMRI voxel samples hundreds of thousands of neurons. On a retinotopic map, neurons with similar receptive fields lie close together, so each voxel has a preference: its population receptive field (pRF), the region of visual space it responds to (reviewed in [Dumoulin and Knapen, 2018](/publications/2018-6-11-ARVS/)). We fit pRF models to responses to mapping stimuli and extend them with computations such as divisive normalization.
 
 ### A pRF model in three steps
 
@@ -21,7 +21,7 @@ An fMRI voxel samples hundreds of thousands of neurons. On a retinotopic map, ne
 
 {% include clip.html id="stimulus-to-bold" %}
 
-**A chain of stages.** The prediction comes from a sequence of operations on the stimulus: extracting features, pooling them over space with the receptive field, transforming the pooled signal, neural dynamics and the hemodynamic response. Most stages have parameters of their own, and the pRF models we use differ in what these stages compute.
+**A chain of stages.** The prediction comes from a sequence of operations on the stimulus: extracting features (reviewed in [Roth et al., 2024](/publications/2024-06-21-chapter/)), pooling them over space with the receptive field, transforming the pooled signal, neural dynamics and the hemodynamic response. Most stages have parameters of their own, and the pRF models we use differ in what these stages compute.
 
 {% include clip.html id="model-as-chain" %}
 
@@ -61,4 +61,4 @@ For behavior and the pupil, we use models of learning and decision making to est
 
 ## Open questions
 
-Can a small set of canonical computations, with parameters set by local neurochemistry, account for responses beyond visual cortex? How should encoding models handle the eye movements and complex input of natural vision? To make these models easier to apply and extend, the Popylar project develops [prfmodel](/software/), a community Python package for pRF and connective field modeling. Version 0.2.0 was released for our [workshop in Coimbra](/2026/11/06/popylar-workshop-coimbra.html) in November 2026.
+Can a small set of canonical computations, with parameters set by local neurochemistry, account for responses beyond visual cortex? How should encoding models handle the eye movements and complex input of natural vision, as in [Arrow of Time](/arrow-of-time/)? To make these models easier to apply and extend, the Popylar project develops [prfmodel](/software/), a community Python package for pRF and connective field modeling. Version 0.2.0 was released for our [workshop in Coimbra](/2026/11/06/popylar-workshop-coimbra.html) in November 2026.

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Arrow of Time dataset nearing completion
-description: Final subjects are being scanned for our intensive 7T fMRI dataset of brain responses to brief naturalistic videos.
+description: Our intensive 7T fMRI dataset of brain responses to brief naturalistic videos is nearly complete.
 date: 2026-04-24 12:00:00
 img: /img/posts/ccn-AOT.png
 ---

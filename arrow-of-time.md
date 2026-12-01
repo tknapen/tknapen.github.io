@@ -45,4 +45,4 @@ Deep sampling pays off only if the sessions line up. The movie steps through the
 
 ## Status
 
-The last scanning sessions take place in November 2026, and basic processing of the data is done. A data paper will follow. Earlier news: [Arrow of Time dataset nearing completion]({{ aot.post | relative_url }}).
+Scanning was completed in November 2026, and basic processing of the data is done. A data paper will follow. Earlier news: [Arrow of Time dataset nearing completion]({{ aot.post | relative_url }}).
