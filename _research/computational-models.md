@@ -41,6 +41,14 @@ In the divisive normalization pRF model, the transformation stage is a division.
 
 {% include clip.html id="dn-size-tuning" %}
 
+### Attention fields
+
+Attending a location pulls pRFs toward it. Attention field models describe this as a multiplication: the pRF is multiplied by a Gaussian attention field centered on the attended location, and the product lies closer to that location. The narrower the attention field, the larger the shift.
+
+{% include clip.html id="attention-field" %}
+
+The animation shows the simplest form of the model, with parameter values chosen to make the shift easy to see. The model that fits our data best is slightly more complex: it adds an offset to the attention field. It is described in [Sheikh Abdirashid et al. (2025)](/publications/2025-09-02-JoV/).
+
 ### From brain to brain
 
 Connective field models apply the same idea from brain to brain. They explain a region's responses from a Gaussian patch of activity on a topographic source map such as primary visual cortex (V1). Depending on the source map, the patch's center stands for a location in visual space or a position on the body, and its size, in millimeters of cortex, measures the spatial scale of integration. They need only brain activity, so they can be fit to data from any experiment, including movie watching and rest ([Knapen, 2021](/publications/2021-01-12-PNAS/)).
@@ -55,7 +63,7 @@ For behavior and the pupil, we use models of learning and decision making to est
 
 **Normalization and neurochemistry.** Across regions of visual cortex, the model's parameters covaried with receptor densities from an independent positron emission tomography atlas. The activation constant, a constant added to the drive of the activation pool, was higher where GABA receptor density was higher and lower where serotonin 5-HT<sub>1A</sub> density was higher ([Aqil et al., 2024](/publications/2024-01-03-SA/)). This evidence is correlational, and the two measures come from different people. A drug study tested the link. In a randomized, double-blind, placebo-controlled crossover study, 5 mg and 10 mg of psilocybin, a serotonergic psychedelic, increased the Ebbinghaus illusion by about 40% and 60% relative to placebo. In 7T fMRI, psilocybin reduced surround suppression in V1, V2 and V3, which the normalization model captured as a lower activation constant. The relation between the cortical and the perceptual change across individuals is limited by sample size (12 participants with fMRI) ([Aqil et al., 2025](/publications/2025-11-21-NC/)).
 
-**Attention changes how visual cortex samples space.** Attending a location pulls pRFs toward it. Attention field models describe this as a multiplication: the pRF is multiplied by a Gaussian attention field centered on the attended location, and the product lies closer to that location. Spatial and feature-based attention interacted in this resampling, in a way explained by variations in the precision of the attention field ([van Es et al., 2018](/publications/2018-12-07-EL/)). Attention focused on a 0.1° target at fixation attracted pRFs more strongly than attention distributed over the display ([Sheikh Abdirashid et al., 2025](/publications/2025-09-02-JoV/)). Lowering stimulus contrast from 80% to 5% changed response amplitudes but not the attraction, as attention field models predict and a Bayesian account does not ([Sheikh Abdirashid et al., 2025, preprint](/publications/2025-07-04-bioRxiv/)).
+**Attention changes how visual cortex samples space.** Attention pulls pRFs toward the attended location, as an [attention field](#attention-fields) predicts. Spatial and feature-based attention interacted in this resampling, in a way explained by variations in the precision of the attention field ([van Es et al., 2018](/publications/2018-12-07-EL/)). Attention focused on a 0.1° target at fixation attracted pRFs more strongly than attention distributed over the display ([Sheikh Abdirashid et al., 2025](/publications/2025-09-02-JoV/)). Lowering stimulus contrast from 80% to 5% changed response amplitudes but not the attraction, as attention field models predict and a Bayesian account does not ([Sheikh Abdirashid et al., 2025, preprint](/publications/2025-07-04-bioRxiv/)).
 
 **The pupil tracks learning variables.** In a reinforcement learning task, the human pupil dilated before a choice with trial-by-trial value beliefs. After feedback, early dilation scaled with value uncertainty and later constriction with signed reward prediction errors ([Van Slooten et al., 2018](/publications/2018-11-30-PCB/)).
 

@@ -73,6 +73,23 @@
   page: /research/computational-models/
   page_title: Computational models
 
+- id: attention-field
+  title: An attention field pulls a pRF
+  caption: >-
+    Simulation of an attention field model. Left, the visual field with the attention field centered on
+    fixation (shaded, with a ring at one standard deviation) and a pRF: dashed where it lies without
+    attention, solid where it lies with attention. Right, their profiles along the horizontal meridian, each
+    scaled to a peak of 1. The pRF with attention is the product of the other two. As the attention field
+    narrows from 30 to 2.5 degrees, the pRF shifts 1.1 degrees toward fixation and becomes smaller. Five more
+    pRFs then appear, and all are pulled toward fixation together. Parameter values are illustrative and
+    make the shift larger than measured shifts; the model that fits the data best also has an offset on the
+    attention field.
+  width: 1280
+  height: 640
+  seconds: 15
+  page: /research/computational-models/
+  page_title: Computational models
+
 - id: connective-field
   title: Fitting a connective field
   caption: >-
