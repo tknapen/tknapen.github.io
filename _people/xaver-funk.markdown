@@ -4,6 +4,7 @@ role: Postdoctoral researcher (from 2027)
 status: current
 order: 3
 start: 2027
+incoming: true                  # remove once he has started; the page then says "In the lab since 2027"
 photo: /img/people/xf.jpg
 pubname: "Funk X"
 themes: [perception-awareness, topographic-maps]

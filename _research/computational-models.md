@@ -55,6 +55,10 @@ Connective field models apply the same idea from brain to brain. They explain a 
 
 {% include clip.html id="connective-field" %}
 
+### Separating overlapping responses
+
+Events in an experiment often follow each other faster than the responses they evoke, so the responses overlap in the measured signal. Deconvolution treats the signal as a sum of one response per kind of event, shifted to the time of each event, and solves for the shapes of those responses by linear regression, without assuming a shape in advance. We use it for pupil size and for fMRI ([Knapen et al., 2016](/publications/2016-05-18-PO/)); it is implemented in [nideconv](/software/).
+
 For behavior and the pupil, we use models of learning and decision making to estimate latent processes trial by trial. Our model-fitting software is listed under [software and data](/software/).
 
 ## What we have found

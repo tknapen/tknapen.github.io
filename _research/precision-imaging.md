@@ -30,4 +30,4 @@ Line-scanning fMRI gives up volume coverage to sample a single line through cort
 
 ## Open questions
 
-How well do models fit to many hours of data in one brain generalize to new stimuli and to other people? Which questions need a dense, multipurpose dataset, and which a fast measurement aimed at one location? We are preparing [Arrow of Time](/arrow-of-time/) as an open resource; its first release is planned around the turn of the year 2026/27 ([get notified](https://forms.gle/BMmfyWEZKL7vU5Va9)).
+How well do models fit to many hours of data in one brain generalize to new stimuli and to other people? Which questions need a dense, multipurpose dataset, and which a fast measurement aimed at one location? We are preparing [Arrow of Time](/arrow-of-time/) as an open resource. {{ site.data.lab.aot.release }} You can [sign up to be notified]({{ site.data.lab.aot.signup }}).

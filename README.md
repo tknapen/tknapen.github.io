@@ -95,6 +95,7 @@ role: PhD student
 status: current                 # pi | current | alumni
 order: 2026                     # sort key, usually the start year
 start: 2026
+incoming: true                  # optional: has not started yet ("Joins the lab in <start>"); remove on arrival
 end:                            # year of leaving, for alumni
 now: ""                         # alumni: current position or institution
 photo: /img/people/fl.jpg       # optional; initials are shown without it

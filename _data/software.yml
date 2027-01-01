@@ -34,6 +34,9 @@
   description: "Python package to estimate the shape of responses in fMRI, pupil and other time series by deconvolution, including hierarchical Bayesian estimation."
   url: https://github.com/VU-Cog-Sci/nideconv
   docs: https://nideconv.readthedocs.io/en/latest/
+  extra_links:
+    - label: How deconvolution works
+      url: /research/computational-models/#separating-overlapping-responses
   themes: [computational-models]
   featured: true
 
