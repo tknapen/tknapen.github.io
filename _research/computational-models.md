@@ -59,6 +59,8 @@ Connective field models apply the same idea from brain to brain. They explain a 
 
 Events in an experiment often follow each other faster than the responses they evoke, so the responses overlap in the measured signal. Deconvolution treats the signal as a sum of one response per kind of event, shifted to the time of each event, and solves for the shapes of those responses by linear regression, without assuming a shape in advance. We use it for pupil size and for fMRI ([Knapen et al., 2016](/publications/2016-05-18-PO/)); it is implemented in [nideconv](/software/).
 
+{% include clip.html id="deconvolution" %}
+
 ### Models of learning
 
 For behavior and the pupil, we use reinforcement learning models. Such a model keeps a value belief for each option. After every outcome it updates the belief by a fraction, the learning rate, of the prediction error: the difference between the outcome and the belief. Fitted to a participant's choices, the model gives trial-by-trial estimates of beliefs and prediction errors, which we compare with pupil size and BOLD responses.
