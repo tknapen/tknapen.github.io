@@ -1,0 +1,44 @@
+{%- comment -%} Written by tools/make_datasets_figure.py; change the numbers there, not here. {%- endcomment -%}
+<figure class="chart">
+  <svg viewBox="0 0 480 340" role="img" aria-labelledby="fig-datasets-title fig-datasets-desc">
+    <title id="fig-datasets-title">Three 7T fMRI datasets by participants and hours of fMRI per participant</title>
+    <desc id="fig-datasets-desc">Scatter plot with logarithmic axes. The Natural Scenes Dataset (8 participants, 30 to 40 hours each) and Arrow of Time (8 participants, 15 hours each) lie at few participants and many hours. The Human Connectome Project 7T data (181 participants, about 2.5 hours each) lie at many participants and few hours.</desc>
+    <path class="chart-axis" d="M56 16V292H466"/>
+    <path class="chart-axis" d="M75.9 292v5"/>
+    <text class="chart-tick" x="75.9" y="311.0" text-anchor="middle">5</text>
+    <path class="chart-axis" d="M137.6 292v5"/>
+    <text class="chart-tick" x="137.6" y="311.0" text-anchor="middle">10</text>
+    <path class="chart-axis" d="M199.3 292v5"/>
+    <text class="chart-tick" x="199.3" y="311.0" text-anchor="middle">20</text>
+    <path class="chart-axis" d="M280.9 292v5"/>
+    <text class="chart-tick" x="280.9" y="311.0" text-anchor="middle">50</text>
+    <path class="chart-axis" d="M342.6 292v5"/>
+    <text class="chart-tick" x="342.6" y="311.0" text-anchor="middle">100</text>
+    <path class="chart-axis" d="M404.3 292v5"/>
+    <text class="chart-tick" x="404.3" y="311.0" text-anchor="middle">200</text>
+    <path class="chart-axis" d="M56 292.0h-5"/>
+    <text class="chart-tick" x="47.0" y="296.5" text-anchor="end">1</text>
+    <path class="chart-axis" d="M56 245.3h-5"/>
+    <text class="chart-tick" x="47.0" y="249.8" text-anchor="end">2</text>
+    <path class="chart-axis" d="M56 183.5h-5"/>
+    <text class="chart-tick" x="47.0" y="188.0" text-anchor="end">5</text>
+    <path class="chart-axis" d="M56 136.8h-5"/>
+    <text class="chart-tick" x="47.0" y="141.3" text-anchor="end">10</text>
+    <path class="chart-axis" d="M56 90.1h-5"/>
+    <text class="chart-tick" x="47.0" y="94.6" text-anchor="end">20</text>
+    <path class="chart-axis" d="M56 28.3h-5"/>
+    <text class="chart-tick" x="47.0" y="32.8" text-anchor="end">50</text>
+    <text class="chart-title" x="261.0" y="334.0" text-anchor="middle">participants</text>
+    <text class="chart-title" x="14.0" y="154.0" text-anchor="middle" transform="rotate(-90 14 154.0)">hours of 7T fMRI per participant</text>
+    <path class="chart-range" d="M117.7 62.7V43.3"/>
+    <text class="chart-name" x="131.7" y="52.0" text-anchor="start">Natural Scenes Dataset</text>
+    <text class="chart-note" x="131.7" y="68.0" text-anchor="start">deep: 8 people, 30 to 40 h each</text>
+    <circle class="chart-mark chart-mark-own" cx="117.7" cy="109.5" r="6"/>
+    <text class="chart-name" x="131.7" y="110.5" text-anchor="start">Arrow of Time</text>
+    <text class="chart-note" x="131.7" y="126.5" text-anchor="start">deep: 8 people, 15 h each</text>
+    <circle class="chart-mark" cx="395.4" cy="230.2" r="6"/>
+    <text class="chart-name" x="381.4" y="227.2" text-anchor="end">HCP 7T</text>
+    <text class="chart-note" x="381.4" y="243.2" text-anchor="end">wide: 181 people, about 2.5 h each</text>
+  </svg>
+  <figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>
+</figure>

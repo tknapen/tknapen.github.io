@@ -1312,6 +1312,20 @@ details.more:not([open]) > summary .when-open { display: none; }
 }
 .prose figure img { margin: 0; }
 .prose figcaption { font-size: 0.875rem; color: var(--muted); margin-top: 0.5rem; }
+
+/* Charts: inline SVG figures written by tools/make_*_figure.py. Colors are tokens, so they follow the page in
+   light and dark mode; sizes are in the units of the SVG's viewBox. */
+.chart { max-width: 34rem; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { font-family: inherit; }
+.chart-axis { fill: none; stroke: var(--rule-strong); stroke-width: 1.25; }
+.chart-tick { font-size: 13px; fill: var(--muted); }
+.chart-title { font-size: 13.5px; fill: var(--text-mid); }
+.chart-name { font-size: 15px; font-weight: 600; fill: var(--text); }
+.chart-note { font-size: 13px; fill: var(--muted); }
+.chart-mark { fill: var(--text); }
+.chart-mark-own { fill: var(--hue-precision-imaging); }
+.chart-range { fill: none; stroke: var(--text); stroke-width: 9; stroke-linecap: round; }
 .prose iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; margin: 1.5rem 0; }
 .prose table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 0.9375rem; }
 .prose th, .prose td { padding: 0.45rem 0.9rem 0.45rem 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
@@ -1604,6 +1618,8 @@ body { counter-reset: home-section; }
   .logomark-ring { background: none; -webkit-mask: none; mask: none; border: 2px solid CanvasText; }
   .logomark-dot { background: CanvasText; }
   .pub-hist-bars span { forced-color-adjust: none; background: CanvasText; }
+  .chart-mark, .chart-mark-own { fill: CanvasText; }
+  .chart-range, .chart-axis { stroke: CanvasText; }
 }
 @media print {
   .ornament, .hero-slide::before, .logomark,

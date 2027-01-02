@@ -42,6 +42,8 @@ Each research theme has a colour, `--hue-<theme slug>` (light and dark values in
 
 The line ornaments (eccentricity rings, pRF isolines, contour lines) are inline SVG in `_includes/ornament.html`, drawn in `--ornament` at `--ornament-opacity`. They are decorative (`aria-hidden`) and hidden in print and in forced-colours mode. The logomark in the header is CSS (`.logomark`, using `--polar-wheel`): the polar-angle colour ring around a fixation dot. The tab icon is the same mark. `tools/make_favicon.py` writes `assets/img/favicon.svg`, whose dot is graphite or white depending on the browser's colour scheme; `favicon-48.png` and `apple-touch-icon.png` in the same folder are renders of it for browsers that do not take SVG icons.
 
+The chart on the precision imaging page (datasets by participants and hours) is inline SVG, so it takes the page's typeface and colors in light and dark mode. `tools/make_datasets_figure.py` writes it to `_includes/fig-datasets.html`; the numbers and their sources are in that script, and its classes are styled under "Charts" in `assets/css/site.css`. The page passes the caption: `{% include fig-datasets.html caption=... %}`.
+
 ## Add a publication
 
 Create `_publications/2026-03-01-JoN.markdown` (date of publication, short journal code):
