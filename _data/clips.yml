@@ -90,6 +90,23 @@
   page: /research/computational-models/
   page_title: Computational models
 
+- id: deconvolution
+  title: Separating overlapping responses
+  caption: >-
+    Simulation of deconvolution. Top, a timeline with two kinds of events, A and B, marked as ticks. Each
+    event evokes a response of a fixed shape, shown in the lower panels. The responses overlap and add up,
+    and with noise added they give the measured signal. The view then widens from the first 40 seconds to
+    the whole run of 240 seconds, and a shaded band marks the data used. Bottom, the response to each kind
+    of event: the simulated shape (dashed) and the estimate from the data under the band (solid). The
+    estimates are rough with 10 seconds of data and settle on the simulated shapes as the band grows. They
+    are finite impulse response fits made with nideconv; the response shapes and the noise level are
+    illustrative.
+  width: 1280
+  height: 640
+  seconds: 17
+  page: /research/computational-models/
+  page_title: Computational models
+
 - id: connective-field
   title: Fitting a connective field
   caption: >-
