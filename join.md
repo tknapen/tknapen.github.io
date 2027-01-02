@@ -22,9 +22,9 @@ If you have your own fellowship funding, or plan to apply for it, you are welcom
 
 ## What you learn and do here
 
-We acquire our imaging data at the Spinoza Centre for Neuroimaging in Amsterdam, where much of our work uses ultra-high-field (7T) fMRI. Many studies also use eye tracking and pupillometry.
+We acquire our imaging data at the Spinoza Centre for Neuroimaging in Amsterdam, where much of our work uses ultra-high-field (7T) fMRI, as in the [Arrow of Time](/arrow-of-time/) dataset. Many studies also use eye tracking and pupillometry.
 
-Analysis happens in Python. A large part of it is computational modeling: models that link brain responses to the sensory input and to behavior, such as population receptive field and connective field models. We write open-source software for this work and share it, including [prfpy](https://github.com/VU-Cog-Sci/prfpy) and [nideconv](https://github.com/VU-Cog-Sci/nideconv); the [Software & data](/software/) page lists the rest.
+Analysis happens in Python. A large part of it is computational modeling: models that link brain responses to the sensory input and to behavior, such as population receptive field and connective field models. We write open-source software for this work and share it, including [prfmodel](https://github.com/popylar-org/prfmodel), [prfpy](https://github.com/VU-Cog-Sci/prfpy) and [nideconv](https://github.com/VU-Cog-Sci/nideconv); the [Software & data](/software/) page lists the rest.
 
 ## How we work
 

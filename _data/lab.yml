@@ -78,6 +78,8 @@ aot:
       label: 7T scanning per participant
     - value: "1.7 mm"
       label: Isotropic resolution
+  # The one place that states the release timing: the home page, the Arrow of Time page and the
+  # precision imaging page all print this sentence.
   release: The first release is planned around the turn of the year (2026/27).
   signup: https://forms.gle/BMmfyWEZKL7vU5Va9
   page: /arrow-of-time/          # the dataset's own page: what it is for, its design, first results

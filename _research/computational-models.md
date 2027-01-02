@@ -17,7 +17,7 @@ An fMRI voxel samples hundreds of thousands of neurons. On a retinotopic map, ne
 
 ### A pRF model in three steps
 
-**From stimulus to signal.** A mapping stimulus, here a bar that sweeps across the visual field, drives a voxel whenever it overlaps the voxel's receptive field. The model turns that overlap into a predicted neural response and then, through the hemodynamic response, into a predicted BOLD time series.
+**From stimulus to signal.** A mapping stimulus, here a bar that sweeps across the visual field, drives a voxel whenever it overlaps the voxel's receptive field. The model turns that overlap into a predicted neural response and then, through the hemodynamic response, into a predicted blood-oxygen-level-dependent (BOLD) time series.
 
 {% include clip.html id="stimulus-to-bold" %}
 
@@ -55,7 +55,15 @@ Connective field models apply the same idea from brain to brain. They explain a 
 
 {% include clip.html id="connective-field" %}
 
-For behavior and the pupil, we use models of learning and decision making to estimate latent processes trial by trial. Our model-fitting software is listed under [software and data](/software/).
+### Separating overlapping responses
+
+Events in an experiment often follow each other faster than the responses they evoke, so the responses overlap in the measured signal. Deconvolution treats the signal as a sum of one response per kind of event, shifted to the time of each event, and solves for the shapes of those responses by linear regression, without assuming a shape in advance. We use it for pupil size and for fMRI ([Knapen et al., 2016](/publications/2016-05-18-PO/)); it is implemented in [nideconv](/software/).
+
+### Models of learning
+
+For behavior and the pupil, we use reinforcement learning models. Such a model keeps a value belief for each option. After every outcome it updates the belief by a fraction, the learning rate, of the prediction error: the difference between the outcome and the belief. Fitted to a participant's choices, the model gives trial-by-trial estimates of beliefs and prediction errors, which we compare with pupil size and BOLD responses.
+
+Our model-fitting software is listed under [software and data](/software/).
 
 ## What we have found
 
@@ -65,7 +73,7 @@ For behavior and the pupil, we use models of learning and decision making to est
 
 **Attention changes how visual cortex samples space.** Attention pulls pRFs toward the attended location, as an [attention field](#attention-fields) predicts. Spatial and feature-based attention interacted in this resampling, in a way explained by variations in the precision of the attention field ([van Es et al., 2018](/publications/2018-12-07-EL/)). Attention focused on a 0.1° target at fixation attracted pRFs more strongly than attention distributed over the display ([Sheikh Abdirashid et al., 2025](/publications/2025-09-02-JoV/)). Lowering stimulus contrast from 80% to 5% changed response amplitudes but not the attraction, as attention field models predict and a Bayesian account does not ([Sheikh Abdirashid et al., 2025, preprint](/publications/2025-07-04-bioRxiv/)).
 
-**The pupil tracks learning variables.** In a reinforcement learning task, the human pupil dilated before a choice with trial-by-trial value beliefs. After feedback, early dilation scaled with value uncertainty and later constriction with signed reward prediction errors ([Van Slooten et al., 2018](/publications/2018-11-30-PCB/)).
+**Learning signals in the pupil, visual cortex and striatum.** In a reinforcement learning task, the human pupil dilated before a choice with trial-by-trial value beliefs. After feedback, early dilation scaled with value uncertainty and later constriction with signed reward prediction errors ([Van Slooten et al., 2018](/publications/2018-11-30-PCB/)). In visual cortex, BOLD responses related to value beliefs during choice and to signed prediction errors after outcomes, and helped predict later value-based choices ([Jahfari et al., 2020](/publications/2020-04-01-CC/)). In Parkinson's disease, dopaminergic medication lowered learning rates for negative outcomes and the striatum's sensitivity to prediction errors ([McCoy et al., 2019](/publications/2019-11-20-B/)).
 
 ## Open questions
 

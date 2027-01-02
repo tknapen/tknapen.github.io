@@ -9,7 +9,7 @@ redirect_from:
 <div class="wrap">
   <header class="page-header page-header-wide">
     <h1 class="page-title">Research</h1>
-    <p class="page-lead">Our work is organized in four themes that share methods, models and data. Each theme page describes the questions we ask and lists the relevant papers, people and tools.</p>
+    <p class="page-lead">Our work is organized in four themes that share methods, models and data. Each theme page describes the questions we ask and lists the relevant papers, people and tools. Across the themes we use the <a href="{{ '/arrow-of-time/' | relative_url }}">Arrow of Time</a> dataset, and short <a href="{{ '/animations/' | relative_url }}">animations</a> explain our models.</p>
   </header>
   {%- assign themes = site.research | sort: "order" %}
   <div class="grid grid-themes-large">
